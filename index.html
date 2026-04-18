@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aircraft Maintenance English — SHGM & EASA Part-66 Hazırlık</title>
+  <meta name="description"
+    content="Uçak bakım teknisyenleri için SHGM ve EASA Part-66 İngilizce hazırlık uygulaması. 135+ teknik kelime, 305 soru." />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: #060b18;
+      color: #e2e8f0;
+      overflow-x: hidden;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 40px;
+      background: rgba(6, 11, 24, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      color: #fff;
+    }
+
+    .nav-logo span {
+      font-size: 22px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #fff;
+    }
+
+    .nav-cta {
+      background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+      color: #fff;
+      border: none;
+      padding: 10px 22px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+
+    .nav-cta:hover {
+      opacity: 0.85;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 20px 80px;
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(29, 78, 216, 0.35), transparent),
+        radial-gradient(ellipse 60% 40% at 80% 80%, rgba(139, 92, 246, 0.15), transparent);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(29, 78, 216, 0.15);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      color: #93c5fd;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 28px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 7vw, 72px);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -2px;
+      color: #fff;
+      margin-bottom: 24px;
+      max-width: 800px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      font-size: clamp(16px, 2.5vw, 20px);
+      color: #94a3b8;
+      max-width: 560px;
+      line-height: 1.7;
+      margin-bottom: 40px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+      color: #fff;
+      padding: 16px 32px;
+      border-radius: 14px;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 4px 24px rgba(59, 130, 246, 0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(59, 130, 246, 0.5);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #e2e8f0;
+      padding: 16px 32px;
+      border-radius: 14px;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* STATS */
+    .stats {
+      display: flex;
+      gap: 0;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 64px;
+      padding: 0 20px;
+    }
+
+    .stat-item {
+      text-align: center;
+      padding: 24px 40px;
+      border-right: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .stat-item:last-child {
+      border-right: none;
+    }
+
+    .stat-num {
+      font-size: 36px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .stat-num span {
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .stat-label {
+      font-size: 13px;
+      color: #64748b;
+      margin-top: 4px;
+    }
+
+    /* FEATURES */
+    .features {
+      padding: 100px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      text-align: center;
+      color: #3b82f6;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: clamp(28px, 5vw, 44px);
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 60px;
+      letter-spacing: -1px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .feature-card {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 20px;
+      padding: 32px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .feature-card:hover {
+      border-color: #334155;
+      transform: translateY(-4px);
+    }
+
+    .feature-icon {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, rgba(29, 78, 216, 0.3), rgba(139, 92, 246, 0.3));
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .feature-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #f1f5f9;
+      margin-bottom: 10px;
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      color: #64748b;
+      line-height: 1.7;
+    }
+
+    /* PRICING */
+    .pricing {
+      padding: 100px 20px;
+      background: #080e1c;
+    }
+
+    .pricing-inner {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 0;
+    }
+
+    @media(max-width: 600px) {
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .pricing-card {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 24px;
+      padding: 36px;
+    }
+
+    .pricing-card.featured {
+      background: linear-gradient(135deg, #0f2460, #1e3a8a);
+      border-color: rgba(59, 130, 246, 0.5);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pricing-card.featured::before {
+      content: '★ En Popüler';
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+    }
+
+    .plan-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: #3b82f6;
+      margin-bottom: 8px;
+    }
+
+    .plan-price {
+      font-size: 40px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .plan-price span {
+      font-size: 16px;
+      font-weight: 400;
+      color: #64748b;
+    }
+
+    .plan-desc {
+      font-size: 13px;
+      color: #64748b;
+      margin-bottom: 24px;
+    }
+
+    .plan-features {
+      list-style: none;
+    }
+
+    .plan-features li {
+      font-size: 14px;
+      color: #94a3b8;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .plan-features li::before {
+      content: '✓';
+      color: #3b82f6;
+      font-weight: 700;
+    }
+
+    .plan-features li.locked::before {
+      content: '✗';
+      color: #374151;
+    }
+
+    .plan-features li.locked {
+      color: #374151;
+    }
+
+    /* SUPPORT */
+    .support {
+      padding: 100px 20px;
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .support-card {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 24px;
+      padding: 48px;
+    }
+
+    .support-card h2 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .support-card p {
+      color: #64748b;
+      margin-bottom: 28px;
+      line-height: 1.7;
+    }
+
+    .support-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(29, 78, 216, 0.15);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      color: #93c5fd;
+      padding: 14px 28px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background 0.2s;
+    }
+
+    .support-email:hover {
+      background: rgba(29, 78, 216, 0.25);
+    }
+
+    /* LEGAL LINKS */
+    .legal {
+      padding: 40px 20px 80px;
+      text-align: center;
+    }
+
+    .legal-links {
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .legal-links a {
+      color: #475569;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .legal-links a:hover {
+      color: #94a3b8;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #030508;
+      border-top: 1px solid #0f172a;
+      padding: 32px 20px;
+      text-align: center;
+      color: #334155;
+      font-size: 13px;
+    }
+
+    @media(max-width: 768px) {
+      nav {
+        padding: 14px 20px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .stat-item {
+        padding: 16px 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">
+      <span>✈️</span> Aircraft Maintenance English
+    </div>
+    <div class="nav-links">
+      <a href="#features">Özellikler</a>
+      <a href="#pricing">Fiyatlandırma</a>
+      <a href="#support">Destek</a>
+    </div>
+    <a href="https://apps.apple.com/app/aircraft-maintenance-english" class="nav-cta" target="_blank">App Store'da
+      Aç</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">✈️ SHGM & EASA Part-66 Hazırlık</div>
+    <h1>Uçak Bakım <span>İngilizcesini</span> Ustalıkla Öğren</h1>
+    <p class="hero-sub">Havacılık bakım teknisyenleri için tasarlandı. 135+ teknik terim ve 305 soru ile SHGM/EASA
+      sınavına hazır ol.</p>
+    <div class="hero-buttons">
+      <a href="https://apps.apple.com/app/aircraft-maintenance-english" class="btn-primary" target="_blank">
+        🍎 App Store'dan İndir
+      </a>
+      <a href="#features" class="btn-secondary">Daha Fazla Bilgi</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <div class="stat-num"><span>135+</span></div>
+        <div class="stat-label">Teknik Terim</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num"><span>305</span></div>
+        <div class="stat-label">Sınav Sorusu</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num"><span>15+</span></div>
+        <div class="stat-label">ATA Bölümü</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num"><span>100%</span></div>
+        <div class="stat-label">Offline Çalışır</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-label">Özellikler</div>
+    <h2 class="section-title">Tek Uygulamada Her Şey</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🃏</div>
+        <h3>Akıllı Kelime Kartları</h3>
+        <p>Spaced repetition sistemi ile 135+ havacılık teknik terimini kalıcı olarak öğren. ATA bölümlerine göre
+          kategorize edilmiş içerik.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📝</div>
+        <h3>SHGM/EASA Soru Bankası</h3>
+        <p>305 özgün soru — gramer, çeviri ve kelime bilgisi. Her soruya Türkçe ipucu ve detaylı açıklama eşlik ediyor.
+        </p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>İlerleme Takibi</h3>
+        <p>Sınav geçmişin, ortalama puanın ve öğrendiğin kelimeler tek ekranda. Gelişimini anlık takip et.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌙</div>
+        <h3>Karanlık / Açık Mod</h3>
+        <p>Gece ve gündüz kullanımına uygun tema desteği. Göz yorgunluğunu en aza indir.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📡</div>
+        <h3>Tamamen Offline</h3>
+        <p>İnternet bağlantısı olmadan da çalışır. Uçak içinde, hangar'da, her yerde öğren.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Gizlilik Garantisi</h3>
+        <p>Hiçbir kişisel veri sunucuya gönderilmez. Tüm ilerleme verisi cihazında saklanır.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="pricing-inner">
+      <div class="section-label">Fiyatlandırma</div>
+      <h2 class="section-title">Ücretsiz Başla</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="plan-name">ÜCRETSİZ</div>
+          <div class="plan-price">₺0 <span>/ süresiz</span></div>
+          <div class="plan-desc">Uygulamayı keşfet</div>
+          <ul class="plan-features">
+            <li>10 kelime kartı erişimi</li>
+            <li>1 deneme sınavı</li>
+            <li class="locked">Tüm 135+ kelime kartı</li>
+            <li class="locked">Tüm 305 soru</li>
+            <li class="locked">Kelime testi özelliği</li>
+          </ul>
+        </div>
+        <div class="pricing-card featured">
+          <div class="plan-name">PRO</div>
+          <div class="plan-price">99 ₺<span style="-webkit-text-fill-color:#fff">—</span> <span>/ ay</span></div>
+          <div class="plan-desc">Sınırsız erişim</div>
+          <ul class="plan-features">
+            <li>Tüm 135+ kelime kartı</li>
+            <li>Tüm 305 sınav sorusu</li>
+            <li>Öğrenilen kelime testi</li>
+            <li>Öncelikli içerik güncellemeleri</li>
+            <li>Tüm ATA kategorileri</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUPPORT -->
+  <section class="support" id="support">
+    <div class="support-card">
+      <h2>💬 Destek</h2>
+      <p>Uygulama hakkında sorularınız, önerileriniz veya hata bildirimi için bizimle iletişime geçin. En kısa sürede
+        yanıt vereceğiz.</p>
+      <a href="mailto:muhammetfatihkurt@gmail.com" class="support-email">
+        📧 muhammetfatihkurt@gmail.com
+      </a>
+    </div>
+  </section>
+
+  <!-- LEGAL -->
+  <div class="legal">
+    <div class="legal-links">
+      <a href="privacy-policy.html">Gizlilik Politikası</a>
+      <a href="terms-of-use.html">Kullanım Koşulları</a>
+      <a href="mailto:muhammetfatihkurt@gmail.com">İletişim</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Aircraft Maintenance English. Tüm hakları saklıdır.
+  </footer>
+
+</body>
+
+</html>

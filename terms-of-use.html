@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use – Aircraft Maintenance English</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0a0e1a;
+      color: #e2e8f0;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      padding: 60px 20px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 250px;
+      height: 250px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 50%;
+    }
+
+    .header-icon {
+      font-size: 52px;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    header h1 {
+      font-size: clamp(24px, 5vw, 36px);
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 15px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-top: 14px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+
+    .lang-btn {
+      padding: 8px 24px;
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: transparent;
+      color: #94a3b8;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active {
+      background: #0f3460;
+      border-color: #e94560;
+      color: #fff;
+    }
+
+    .section {
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+      transition: border-color 0.2s;
+    }
+
+    .section:hover {
+      border-color: #374151;
+    }
+
+    .section-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, #0f3460, #e94560);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      margin-bottom: 14px;
+    }
+
+    .section h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #f1f5f9;
+      margin-bottom: 12px;
+    }
+
+    .section p,
+    .section li {
+      font-size: 15px;
+      color: #94a3b8;
+      line-height: 1.75;
+    }
+
+    .section ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .section li {
+      margin-bottom: 6px;
+    }
+
+    .warning-box {
+      background: rgba(239, 68, 68, 0.08);
+      border: 1px solid rgba(239, 68, 68, 0.25);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-top: 12px;
+    }
+
+    .warning-box p {
+      color: #fca5a5 !important;
+      font-size: 14px !important;
+    }
+
+    .info-box {
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-top: 12px;
+    }
+
+    .info-box p {
+      color: #6ee7b7 !important;
+      font-size: 14px !important;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, #0f3460, #e94560);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      margin-top: 32px;
+    }
+
+    .contact-card h3 {
+      font-size: 20px;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .contact-card p {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 15px;
+    }
+
+    .contact-card a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .updated {
+      text-align: center;
+      color: #475569;
+      font-size: 13px;
+      margin-top: 40px;
+    }
+
+    footer {
+      background: #070b12;
+      border-top: 1px solid #1f2937;
+      padding: 24px;
+      text-align: center;
+      color: #475569;
+      font-size: 13px;
+    }
+
+    .article-num {
+      display: inline-block;
+      background: rgba(233, 69, 96, 0.15);
+      color: #e94560;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <span class="header-icon">📋</span>
+    <h1>Aircraft Maintenance English</h1>
+    <p>Terms of Use / Kullanım Koşulları</p>
+    <span class="badge">Effective: April 2026</span>
+  </header>
+
+  <div class="container">
+
+    <div class="lang-switch">
+      <button class="lang-btn active" onclick="showLang('tr', event)">🇹🇷 Türkçe</button>
+      <button class="lang-btn" onclick="showLang('en', event)">🇬🇧 English</button>
+    </div>
+
+    <!-- TURKISH -->
+    <div id="content-tr">
+
+      <div class="section">
+        <span class="article-num">Madde 1</span>
+        <h2>Kabul ve Kapsam</h2>
+        <p>Aircraft Maintenance English uygulamasını ("Uygulama") indirerek veya kullanarak bu Kullanım Koşullarını
+          kabul etmiş sayılırsınız. Bu koşulları kabul etmiyorsanız uygulamayı kullanmayınız.</p>
+        <div class="info-box">
+          <p>Bu uygulama, havacılık bakım personelinin mesleki İngilizce gelişimine yönelik bir eğitim aracıdır.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Madde 2</span>
+        <h2>Lisans ve Kullanım Hakkı</h2>
+        <p>Size uygulamayı kişisel, ticari olmayan amaçlarla kullanmak için sınırlı, devredilemez ve münhasır olmayan
+          bir lisans tanıyoruz. Bu lisans çerçevesinde aşağıdakiler yasaktır:</p>
+        <ul>
+          <li>Uygulamayı kopyalamak, değiştirmek veya tersine mühendislik yapmak</li>
+          <li>Uygulamayı satmak, kiralamak veya ticari amaçla kullanmak</li>
+          <li>İçerikleri başka platformlarda izinsiz yayımlamak</li>
+          <li>Uygulama içi içerikleri veri kazıma yöntemleriyle toplamak</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Madde 3</span>
+        <h2>Premium Abonelik</h2>
+        <p>Uygulama, ücretsiz ve ücretli (Pro) katmanlar sunmaktadır.</p>
+        <ul>
+          <li><strong>Ücretsiz plan:</strong> 10 kelime kartı, 1 sınav erişimi</li>
+          <li><strong>Pro plan:</strong> Sınırsız kelime, tüm sınavlar, tam erişim</li>
+        </ul>
+        <div class="info-box">
+          <p>✅ Abonelik ücretleri App Store üzerinden tahsil edilir ve Apple'ın para iade politikasına tabidir.</p>
+        </div>
+        <div class="warning-box">
+          <p>⚠️ Abonelik, siz iptal etmediğiniz sürece otomatik olarak yenilenir. İptal için: Ayarlar → Apple ID →
+            Abonelikler</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Madde 4</span>
+        <h2>İçerik ve Eğitim Sorumluluğu</h2>
+        <p>Uygulamamızdaki tüm içerikler (sorular, kelimeler, açıklamalar) SHGM/EASA standartlarını baz alarak
+          hazırlanmıştır. Ancak:</p>
+        <ul>
+          <li>Bu uygulama resmi SHGM veya EASA sınavları yerine geçmez</li>
+          <li>İçeriklerin doğruluğu garanti edilmez; resmi belgelerle karşılaştırınız</li>
+          <li>Uygulama bir öğrenme yardımcısıdır, sertifika programı değildir</li>
+        </ul>
+        <div class="warning-box">
+          <p>⚠️ Havacılık güvenliğini etkileyen kararlar için her zaman resmi AMM ve teknik yayınlara başvurunuz.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Madde 5</span>
+        <h2>Fikri Mülkiyet</h2>
+        <p>Uygulamadaki tüm içerikler, tasarımlar, görsel öğeler ve yazılım kodu telif hakkı yasaları kapsamında
+          korunmaktadır. Uygulama içindeki hiçbir içerik, açık yazılı izin alınmaksızın çoğaltılamaz.</p>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Madde 6</span>
+        <h2>Sorumluluk Sınırlaması</h2>
+        <p>Uygulama "olduğu gibi" sunulmaktadır. Yürürlükteki yasaların izin verdiği ölçüde:</p>
+        <ul>
+          <li>Uygulamanın kesintisiz veya hatasız çalışacağını garanti etmiyoruz</li>
+          <li>İçerik hatalarından doğan dolaylı zararlardan sorumlu değiliz</li>
+          <li>Uygulama kullanımından kaynaklanan doğrudan veya dolaylı kayıplardan sorumluluk kabul etmiyoruz</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Madde 7</span>
+        <h2>Değişiklikler ve Sonlandırma</h2>
+        <p>Bu koşulları istediğimiz zaman güncelleme hakkını saklı tutarız. Önemli değişiklikler uygulama
+          güncellemesiyle bildirilecektir. Uygulamayı kullanmaya devam etmeniz, güncel koşulları kabul ettiğiniz
+          anlamına gelir.</p>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Madde 8</span>
+        <h2>Uygulanacak Hukuk</h2>
+        <p>Bu Kullanım Koşulları Türkiye Cumhuriyeti yasalarına tabidir. Anlaşmazlık halinde Türk mahkemeleri
+          yetkilidir.</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>📬 İletişim</h3>
+        <p>Kullanım koşullarımız hakkında soru ve görüşleriniz için:</p>
+        <br>
+        <a href="mailto:muhammetfatihkurt@gm.com">muhammetfatihkurt@gmail.com</a>
+      </div>
+
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="content-en" style="display:none">
+
+      <div class="section">
+        <span class="article-num">Article 1</span>
+        <h2>Acceptance and Scope</h2>
+        <p>By downloading or using the Aircraft Maintenance English application ("App"), you agree to these Terms of
+          Use. If you do not agree to these terms, please do not use the app.</p>
+        <div class="info-box">
+          <p>This app is an educational tool for aviation maintenance personnel to improve their professional English
+            skills.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Article 2</span>
+        <h2>License and Usage Rights</h2>
+        <p>We grant you a limited, non-transferable, non-exclusive license to use the app for personal, non-commercial
+          purposes. Under this license, the following are prohibited:</p>
+        <ul>
+          <li>Copying, modifying, or reverse engineering the app</li>
+          <li>Selling, renting, or using the app for commercial purposes</li>
+          <li>Publishing app content on other platforms without permission</li>
+          <li>Collecting in-app content through data scraping methods</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Article 3</span>
+        <h2>Premium Subscription</h2>
+        <p>The app offers both free and paid (Pro) tiers.</p>
+        <ul>
+          <li><strong>Free plan:</strong> 10 flashcards, 1 exam access</li>
+          <li><strong>Pro plan:</strong> Unlimited vocabulary, all exams, full access</li>
+        </ul>
+        <div class="info-box">
+          <p>✅ Subscription fees are collected via the App Store and are subject to Apple's refund policy.</p>
+        </div>
+        <div class="warning-box">
+          <p>⚠️ Subscriptions automatically renew unless cancelled. To cancel: Settings → Apple ID → Subscriptions</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Article 4</span>
+        <h2>Content and Educational Disclaimer</h2>
+        <p>All content in our app (questions, vocabulary, explanations) has been prepared based on SHGM/EASA standards.
+          However:</p>
+        <ul>
+          <li>This app does not replace official SHGM or EASA examinations</li>
+          <li>The accuracy of content is not guaranteed; please verify against official documents</li>
+          <li>The app is a learning aid, not a certification program</li>
+        </ul>
+        <div class="warning-box">
+          <p>⚠️ For decisions affecting aviation safety, always refer to official AMM and technical publications.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Article 5</span>
+        <h2>Intellectual Property</h2>
+        <p>All content, designs, visual elements, and source code in the app are protected by copyright law. No content
+          within the app may be reproduced without explicit written permission.</p>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Article 6</span>
+        <h2>Limitation of Liability</h2>
+        <p>The app is provided "as is." To the extent permitted by applicable law:</p>
+        <ul>
+          <li>We do not guarantee that the app will operate without interruption or error</li>
+          <li>We are not responsible for indirect damages arising from content errors</li>
+          <li>We do not accept liability for direct or indirect losses arising from use of the app</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Article 7</span>
+        <h2>Changes and Termination</h2>
+        <p>We reserve the right to update these terms at any time. Significant changes will be communicated via app
+          updates. Your continued use of the app constitutes acceptance of the updated terms.</p>
+      </div>
+
+      <div class="section">
+        <span class="article-num">Article 8</span>
+        <h2>Governing Law</h2>
+        <p>These Terms of Use are governed by the laws of the Republic of Turkey. Turkish courts shall have jurisdiction
+          in case of disputes.</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>📬 Contact Us</h3>
+        <p>For questions and feedback about our terms:</p>
+        <br>
+        <a href="mailto:muhammetfatih@icloud.com">muhammetfatih@icloud.com</a>
+      </div>
+
+    </div>
+
+    <p class="updated">Son güncelleme / Last updated: April 18, 2026</p>
+  </div>
+
+  <footer>
+    © 2026 Aircraft Maintenance English. All rights reserved.
+  </footer>
+
+  <script>
+    function showLang(lang, event) {
+      document.getElementById('content-tr').style.display = lang === 'tr' ? 'block' : 'none';
+      document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script>
+
+</body>
+
+</html>

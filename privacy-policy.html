@@ -317,6 +317,7 @@
         <p>Gizlilik politikamız hakkında sorularınız için:</p>
         <br>
         <a href="mailto:muhammetfatihkurt@gmail.com">muhammetfatihkurt@gmail.com</a>
+        
       </div>
 
     </div>
@@ -413,11 +414,43 @@
 
   <script>
     function showLang(lang) {
-      document.getElementById('content-tr').style.display = lang === 'tr' ? 'block' : 'none';
-      document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
-      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-      event.target.classList.add('active');
+      var trContent = document.getElementById('content-tr');
+      var enContent = document.getElementById('content-en');
+      if (trContent) trContent.style.display = lang === 'tr' ? 'block' : 'none';
+      if (enContent) enContent.style.display = lang === 'en' ? 'block' : 'none';
+      
+      // Update buttons active class
+      var buttons = document.querySelectorAll('.lang-btn');
+      buttons.forEach(function(btn) {
+        if ((lang === 'tr' && btn.innerText.includes('Türkçe')) || 
+            (lang === 'en' && btn.innerText.includes('English'))) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+      
+      // Update hash silently
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, null, '#' + lang);
+      }
     }
+
+    // Auto-detect language on load
+    window.addEventListener('DOMContentLoaded', function() {
+      var hash = window.location.hash.substring(1);
+      if (hash === 'en' || hash === 'tr') {
+        showLang(hash);
+      } else {
+        // Fallback to browser language
+        var userLang = navigator.language || navigator.userLanguage;
+        if (userLang && userLang.toLowerCase().startsWith('tr')) {
+          showLang('tr');
+        } else {
+          showLang('en'); // Default to English for Apple reviewers
+        }
+      }
+    });
   </script>
 
 </body>
